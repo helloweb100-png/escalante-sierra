@@ -281,7 +281,7 @@ html.js.cargando .hero-eyebrow, html.js.cargando .hero-texto .lead, html.js.carg
 .tray .pin-in { display: block; }
 .tray-grid { position: relative; z-index: 1; width: min(100% - 2 * var(--gut), 1340px); margin-inline: auto; display: grid; gap: 1.5rem; align-items: center; min-width: 0; }
 .tray-num { position: relative; min-width: 0; --fill: calc(var(--p, 1) * 100%); }
-.num30 { display: block; counter-reset: n var(--cnt, 30); font-family: var(--f-display); font-weight: 700; font-size: clamp(11rem, 46vw, 36rem); line-height: .8; letter-spacing: -.03em; white-space: nowrap; }
+.num30 { display: block; counter-reset: n var(--cnt, 25); font-family: var(--f-display); font-weight: 700; font-size: clamp(11rem, 46vw, 36rem); line-height: .8; letter-spacing: -.03em; white-space: nowrap; }
 .num30::before, .num30::after { content: counter(n); display: block; }
 .num30::before { color: transparent; -webkit-text-stroke: 1.5px var(--gold-500); }
 .num30::after { position: absolute; left: 0; top: 0; background: var(--foil); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-mask-image: linear-gradient(to top, #000 var(--fill), transparent var(--fill)); mask-image: linear-gradient(to top, #000 var(--fill), transparent var(--fill)); animation: foilmove 9s linear infinite; }

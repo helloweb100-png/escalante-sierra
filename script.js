@@ -233,7 +233,7 @@
       if (S.tray) {
         var pt = pinProgress(S.tray);
         setP(S.tray, pt);
-        S.tray.style.setProperty('--cnt', Math.round(clamp(pt * 1.15, 0, 1) * 30));
+        S.tray.style.setProperty('--cnt', Math.round(clamp(pt * 1.15, 0, 1) * 25));
         if (S.tray3d) S.tray3d.style.setProperty('--p', clamp(pt * 1.15, 0, 1).toFixed(4));
       }
 
